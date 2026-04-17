@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Output files from testing
+*_rushcut.webm
+test-videos/
